@@ -1,0 +1,4 @@
+node_modules
+
+
+# this doesnot include node_modules folder when u push it
